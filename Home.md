@@ -1,7 +1,7 @@
 # Welcome to the CR wiki!
 
 Here I have tried to layout all the relevant important information regarding the cr repository.<br>
-If you're looking for the documentation you can click on <a href="#">here</a>.<br>
+If you're looking for the documentation you can click on <a href="https://github.com/KaySteinhoff/CR/wiki/Documentation">here</a>.<br>
 If you're looking for the installation page you can click on <a href="#">here</a>.<br>
 
 # Why?
