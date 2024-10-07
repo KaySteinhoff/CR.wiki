@@ -23,4 +23,4 @@
 - <a href="https://github.com/KaySteinhoff/CR/wiki/vec2">vec2</a><br>
 - <a href="https://github.com/KaySteinhoff/CR/wiki/vec3">vec3</a><br>
 - <a href="https://github.com/KaySteinhoff/CR/wiki/vertex">vertex</a><br>
-- <a href="https://github.com/KaySteinhoff/CR/wiki/crTRansform">crTRansform</a><br>
+- <a href="https://github.com/KaySteinhoff/CR/wiki/crTRansform">crTransform</a><br>
