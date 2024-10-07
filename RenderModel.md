@@ -1,4 +1,4 @@
-## unsigned char *RenderModel(<a href="#">vertex</a> *model,<br>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;size_t vertexCount,<br>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<a href="#">crTransform</a> transform,<br>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<a href="#">CR_RenderMode</a> renderMode)
+## unsigned char *RenderModel(<a href="https://github.com/KaySteinhoff/CR/wiki/vertex">vertex</a> *model,<br>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;size_t vertexCount,<br>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<a href="https://github.com/KaySteinhoff/CR/wiki/crTransform">crTransform</a> transform,<br>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<a href="https://github.com/KaySteinhoff/CR/wiki/CR_RenderMode">CR_RenderMode</a> renderMode)
 
 ## Parameters
 
