@@ -1,4 +1,4 @@
-## <a href="https://github.com/KaySteinhoff/CR/wiki/bool">bool</a> InitCR ( unsigned int width,<br>&emsp;&emsp;&emsp;&emsp;unsigned int height,<br>&emsp;&emsp;&emsp;&emsp;<a href="https://github.com/KaySteinhoff/CR/wiki/CR_RENDER_BUFFER_TYPE">CR_RENDER_BUFFER_TYPE</a> bufferType,<br>&emsp;&emsp;&emsp;&emsp;float fov,<br>&emsp;&emsp;&emsp;&emsp;float nearPlane,<br>&emsp;&emsp;&emsp;&emsp;float farPlane)
+## <a href="https://github.com/KaySteinhoff/CR/wiki/bool">bool</a> InitCR (unsigned int width,<br>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;unsigned int height,<br>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<a href="https://github.com/KaySteinhoff/CR/wiki/CR_RENDER_BUFFER_TYPE">CR_RENDER_BUFFER_TYPE</a> bufferType,<br>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;float fov,<br>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;float nearPlane,<br>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;float farPlane)
 
 ## Parameters
 
