@@ -1,4 +1,4 @@
-## SetRenderDestination( unsigned char *dest )
+## void SetRenderDestination( unsigned char *dest )
 
 ## Parameters
 
