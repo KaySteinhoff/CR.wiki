@@ -8,7 +8,7 @@
 ## Usage
 
 - <a href="https://github.com/KaySteinhoff/CR/wiki/RenderModel">RenderModel</a><br>
-- <a href="https://github.com/KaySteinhoff/CR/wiki/CRCleanDepthBuffer">CRCleanDepthBuffer</a><br>
+- <a href="https://github.com/KaySteinhoff/CR/wiki/CRClearDepthBuffer">CRClearDepthBuffer</a><br>
 
 ## Cleaning up
 
