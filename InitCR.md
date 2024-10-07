@@ -1,4 +1,4 @@
-## InitCR ( unsigned int width,<br>&emsp;&emsp;&emsp;&emsp;unsigned int height,<br>&emsp;&emsp;&emsp;&emsp;<a href="#">CR_RENDER_BUFFER_TYPE</a> bufferType,<br>&emsp;&emsp;&emsp;&emsp;float fov,<br>&emsp;&emsp;&emsp;&emsp;float nearPlane,<br>&emsp;&emsp;&emsp;&emsp;float farPlane)
+## <a href="https://github.com/KaySteinhoff/CR/wiki/bool">bool</a> InitCR ( unsigned int width,<br>&emsp;&emsp;&emsp;&emsp;unsigned int height,<br>&emsp;&emsp;&emsp;&emsp;<a href="https://github.com/KaySteinhoff/CR/wiki/CR_RENDER_BUFFER_TYPE">CR_RENDER_BUFFER_TYPE</a> bufferType,<br>&emsp;&emsp;&emsp;&emsp;float fov,<br>&emsp;&emsp;&emsp;&emsp;float nearPlane,<br>&emsp;&emsp;&emsp;&emsp;float farPlane)
 
 ## Parameters
 
@@ -12,7 +12,7 @@ The height of the rendered image(the viewport if you will) as an integer. unsign
 
 ### bufferType
 
-A enum value from the <a href="#">CR_RENDER_BUFFER_TYPE</a> enum to indicate the bit depth of the render target (24 or 32 bit)
+A enum value from the <a href="https://github.com/KaySteinhoff/CR/wiki/CR_RENDER_BUFFER_TYPE">CR_RENDER_BUFFER_TYPE</a> enum to indicate the bit depth of the render target (24 or 32 bit)
 
 ### fov
 
