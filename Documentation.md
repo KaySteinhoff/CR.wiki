@@ -2,25 +2,25 @@
 
 ## Initialization
 
-- <a href="#">InitCR</a><br>
-- <a href="#">SetRenderDestination</a><br>
+- <a href="https://github.com/KaySteinhoff/CR/wiki/InitCR">InitCR</a><br>
+- <a href="https://github.com/KaySteinhoff/CR/wiki/SetRenderDestination">SetRenderDestination</a><br>
 
 ## Usage
 
-- <a href="#">RenderModel</a><br>
-- <a href="#">CRCleanDepthBuffer</a><br>
+- <a href="https://github.com/KaySteinhoff/CR/wiki/RenderModel">RenderModel</a><br>
+- <a href="https://github.com/KaySteinhoff/CR/wiki/CRCleanDepthBuffer">CRCleanDepthBuffer</a><br>
 
 ## Cleaning up
 
-- <a href="#">CleanupCR</a><br>
+- <a href="https://github.com/KaySteinhoff/CR/wiki/CleanupCR">CleanupCR</a><br>
 
 ## Definitions and Enums
 
-- <a href="#">bool</a><br>
-- <a href="#">CRFRAGMENTPROC</a><br>
-- <a href="#">CR_RenderMode</a><br>
-- <a href="#">CR_RENDER_BUFFER_TYPE</a><br>
-- <a href="#">vec2</a><br>
-- <a href="#">vec3</a><br>
-- <a href="#">vertex</a><br>
-- <a href="#">crTRansform</a><br>
+- <a href="https://github.com/KaySteinhoff/CR/wiki/bool">bool</a><br>
+- <a href="https://github.com/KaySteinhoff/CR/wiki/CRFRAGMENTPROC">CRFRAGMENTPROC</a><br>
+- <a href="https://github.com/KaySteinhoff/CR/wiki/CR_RenderMode">CR_RenderMode</a><br>
+- <a href="https://github.com/KaySteinhoff/CR/wiki/CR_RENDER_BUFFER_TYPE">CR_RENDER_BUFFER_TYPE</a><br>
+- <a href="https://github.com/KaySteinhoff/CR/wiki/vec2">vec2</a><br>
+- <a href="https://github.com/KaySteinhoff/CR/wiki/vec3">vec3</a><br>
+- <a href="https://github.com/KaySteinhoff/CR/wiki/vertex">vertex</a><br>
+- <a href="https://github.com/KaySteinhoff/CR/wiki/crTRansform">crTRansform</a><br>
