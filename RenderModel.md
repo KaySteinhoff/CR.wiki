@@ -4,7 +4,7 @@
 
 ### model
 
-A pointer to the verticies of the model that is to be rendered. To know how to define a <a href="#">vertex</a> please visit their documentation page.
+A pointer to the verticies of the model that is to be rendered. To know how to define a <a href="https://github.com/KaySteinhoff/CR/wiki/vertex">vertex</a> please visit their documentation page.
 
 ### vertexCount
 
