@@ -25,3 +25,4 @@
 - <a href="https://github.com/KaySteinhoff/CR/wiki/vec3">vec3</a><br>
 - <a href="https://github.com/KaySteinhoff/CR/wiki/vertex">vertex</a><br>
 - <a href="https://github.com/KaySteinhoff/CR/wiki/crTRansform">crTransform</a><br>
+- <a href="https://github.com/KaySteinhoff/CR/wiki/SettingBits">Setting bits</a><br>
