@@ -4,6 +4,7 @@
 
 - <a href="https://github.com/KaySteinhoff/CR/wiki/InitCR">InitCR</a><br>
 - <a href="https://github.com/KaySteinhoff/CR/wiki/SetRenderDestination">SetRenderDestination</a><br>
+- <a href="https://github.com/KaySteinhoff/CR/wiki/CREnable">CREnable</a><br>
 
 ## Usage
 
